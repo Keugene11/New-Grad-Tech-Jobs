@@ -1,5 +1,177 @@
 [
  {
+  "id": "ashby-clera-242842ef-92a4-44fd-81e7-c3bafdaeabb3",
+  "company_name": "Clera",
+  "title": "Software Engineer, Video Pipeline",
+  "url": "https://jobs.ashbyhq.com/Clera/242842ef-92a4-44fd-81e7-c3bafdaeabb3?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "San Francisco"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798477486,
+  "date_updated": 1798484888,
+  "category": "swe",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "ashby",
+   "board": "clera",
+   "job_id": "242842ef-92a4-44fd-81e7-c3bafdaeabb3"
+  },
+  "understudy_url": "https://understudy.live/apply/42781678?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "external--4869176a-d3d4-400f-a977-81197a138bcb",
+  "company_name": "New Eagle",
+  "title": "Hardware Test Engineer",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1&utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Ann Arbor, MI"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798473446,
+  "date_updated": 1798484888,
+  "category": "hardware",
+  "terms": [],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "4869176a-d3d4-400f-a977-81197a138bcb"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "external--6980ba21-27ac-430e-ac6b-81efaa9d85d8",
+  "company_name": "e2f",
+  "title": "Audio Preference Evaluation Annotator - Swedish",
+  "url": "https://e2finc.clearcompany.com/careers/jobs/155f1a02-a6fd-959d-fb17-002d9bf22737/apply?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Remote in USA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798473428,
+  "date_updated": 1798484888,
+  "category": "data",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "6980ba21-27ac-430e-ac6b-81efaa9d85d8"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "external--cd720946-63c7-46fd-8359-1d238781646c",
+  "company_name": "IBM",
+  "title": "Research Scientist - AI foundations",
+  "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303&utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Cambridge, MA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798472414,
+  "date_updated": 1798484888,
+  "category": "data",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "cd720946-63c7-46fd-8359-1d238781646c"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "external--1520551c-d6ef-4e15-8ace-7c47804f39d7",
+  "company_name": "DigiFlight",
+  "title": "Software Engineer L1",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1&utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Fort Meade, MD"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798470313,
+  "date_updated": 1798484888,
+  "category": "swe",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "1520551c-d6ef-4e15-8ace-7c47804f39d7"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "ashby-meow-277055dc-d55f-4afd-93df-ac2b659fcec8",
+  "company_name": "Meow",
+  "title": "Software Engineer - December 2026 Graduates",
+  "url": "https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "New York City"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798466922,
+  "date_updated": 1798484888,
+  "category": "swe",
+  "terms": [],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "U.S. Citizenship is Required",
+  "on_simplify": true,
+  "source": {
+   "ats": "ashby",
+   "board": "meow",
+   "job_id": "277055dc-d55f-4afd-93df-ac2b659fcec8"
+  },
+  "understudy_url": "https://understudy.live/apply/42731793?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "oracle-fa-espx-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-2440066",
+  "company_name": "Cummins",
+  "title": "Training Development Engineer",
+  "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440066?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Shoreview, MN, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798459200,
+  "date_updated": 1798484888,
+  "category": "swe",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "oracle",
+   "board": "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com|CX_1",
+   "job_id": "2440066"
+  },
+  "understudy_url": "https://understudy.live/apply/42757639?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "external--259f4e40-69b6-492e-a593-1ce66fab06c1",
   "company_name": "Phoenix Group",
   "title": "Junior HR AI Solutions Engineer",
@@ -12,7 +184,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798424456,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -38,7 +210,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798416228,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -54,6 +226,109 @@
   "understudy_url": ""
  },
  {
+  "id": "workday-pae|amentum_careers-r0179234",
+  "company_name": "PAE",
+  "title": "Component Lab Computer Engineer",
+  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Crane, IN"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798416000,
+  "date_updated": 1798484888,
+  "category": "hardware",
+  "terms": [],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "pae|amentum_careers",
+   "job_id": "R0179234"
+  },
+  "understudy_url": "https://understudy.live/apply/42779481?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workable-dsn-b9fd4ca3b1",
+  "company_name": "Diversified Services Network",
+  "title": "(1124905) IT Quality Test Engineer",
+  "url": "https://apply.workable.com/j/B9FD4CA3B1?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Peoria, Illinois, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798416000,
+  "date_updated": 1798484888,
+  "category": "swe",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": false,
+  "source": {
+   "ats": "workable",
+   "board": "dsn",
+   "job_id": "B9FD4CA3B1"
+  },
+  "understudy_url": "https://understudy.live/apply/42788276?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "external--a5683c1d-d97d-42eb-975b-5da70cb8f437",
+  "company_name": "Amentum",
+  "title": "Component Lab Computer Engineer",
+  "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Crane, IN"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798416000,
+  "date_updated": 1798484888,
+  "category": "hardware",
+  "terms": [],
+  "degrees": [
+   "Bachelor's",
+   "Master's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "a5683c1d-d97d-42eb-975b-5da70cb8f437"
+  },
+  "understudy_url": ""
+ },
+ {
+  "id": "external--ed68ec3b-f9cf-43bc-95aa-15327234cd96",
+  "company_name": "Xylem",
+  "title": "AI and Automation Solutions Analyst - Entry Level",
+  "url": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Clackamas County, OR",
+   "Vancouver, BC, Canada"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798416000,
+  "date_updated": 1798484888,
+  "category": "data",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "ed68ec3b-f9cf-43bc-95aa-15327234cd96"
+  },
+  "understudy_url": ""
+ },
+ {
   "id": "external--0b4e8ed3-329f-4900-a4f7-c43edf6ab08e",
   "company_name": "Tacony",
   "title": "Associate Product Manager",
@@ -64,7 +339,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798415865,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -90,7 +365,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798415579,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -116,7 +391,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798415578,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -142,7 +417,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798415217,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -168,7 +443,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798414818,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -195,7 +470,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798414817,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -222,7 +497,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798413816,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -246,7 +521,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798384902,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -270,7 +545,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798372800,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -294,7 +569,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798372178,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -321,7 +596,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798338121,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -347,7 +622,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798334329,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -373,7 +648,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330520,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -399,7 +674,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330203,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -423,7 +698,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330203,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -447,7 +722,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330203,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -471,7 +746,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330203,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -495,7 +770,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330203,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -519,7 +794,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330203,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -543,7 +818,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330202,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -567,7 +842,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330202,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -591,7 +866,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330202,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -615,7 +890,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330200,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -639,7 +914,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330199,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -663,7 +938,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798330180,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -689,7 +964,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798329514,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -715,7 +990,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798329066,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -739,7 +1014,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798328895,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -763,7 +1038,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798328895,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -787,7 +1062,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798326199,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -814,7 +1089,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798313729,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -845,7 +1120,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798312347,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -871,7 +1146,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301775,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -897,7 +1172,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301659,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -924,7 +1199,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798301539,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -950,7 +1225,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300851,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -976,7 +1251,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300808,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -1002,7 +1277,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300803,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -1028,7 +1303,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798300803,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -1054,7 +1329,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798299694,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -1080,7 +1355,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798299199,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -1104,7 +1379,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298549,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -1131,7 +1406,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298548,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1157,7 +1432,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298537,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1183,7 +1458,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298523,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1210,7 +1485,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298521,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1237,7 +1512,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298512,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1265,7 +1540,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798298264,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -1291,7 +1566,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297885,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -1317,7 +1592,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297877,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1344,7 +1619,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297769,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -1370,7 +1645,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297758,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -1396,7 +1671,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297693,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1422,7 +1697,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297693,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1448,7 +1723,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297506,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -1475,7 +1750,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297505,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -1501,7 +1776,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798297504,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -1528,7 +1803,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284898,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -1556,7 +1831,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284825,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -1582,7 +1857,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284807,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -1608,7 +1883,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284806,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1634,7 +1909,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284805,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -1659,7 +1934,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284805,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -1685,7 +1960,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284805,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -1709,7 +1984,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284713,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -1736,7 +2011,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284702,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -1761,7 +2036,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284702,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -1788,7 +2063,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284702,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -1814,7 +2089,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284665,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -1840,7 +2115,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284592,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -1864,7 +2139,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284304,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -1892,7 +2167,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284141,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1918,7 +2193,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284141,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1944,7 +2219,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284139,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1970,7 +2245,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284139,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -1997,7 +2272,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284137,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -2023,7 +2298,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284136,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -2049,7 +2324,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798284075,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -2075,7 +2350,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283488,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -2101,7 +2376,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283298,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2127,7 +2402,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283297,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2153,7 +2428,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283297,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -2177,7 +2452,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283297,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2203,7 +2478,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283296,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -2229,7 +2504,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283296,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2255,7 +2530,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283296,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2281,7 +2556,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283295,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -2307,7 +2582,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798283295,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2333,7 +2608,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282967,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2362,7 +2637,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282962,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2389,7 +2664,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282962,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -2416,7 +2691,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282961,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2442,7 +2717,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282961,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -2468,7 +2743,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282955,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2494,7 +2769,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282907,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -2518,7 +2793,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282907,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -2542,7 +2817,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282620,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -2566,7 +2841,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282462,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2592,7 +2867,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282460,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2618,7 +2893,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282434,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -2644,7 +2919,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282411,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -2671,7 +2946,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282396,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -2697,7 +2972,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282290,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -2723,7 +2998,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282268,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -2749,7 +3024,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798282245,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2777,7 +3052,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281666,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2803,7 +3078,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281562,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2829,7 +3104,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281366,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -2856,7 +3131,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798281361,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -2883,7 +3158,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280610,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -2909,7 +3184,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280609,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -2936,7 +3211,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280609,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -2962,7 +3237,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280607,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -2988,7 +3263,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280607,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3014,7 +3289,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3041,7 +3316,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3067,7 +3342,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -3091,7 +3366,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280606,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -3115,7 +3390,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798280605,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3132,32 +3407,6 @@
   "understudy_url": ""
  },
  {
-  "id": "external--1b762872-ce53-47b9-a032-b549472eabfa",
-  "company_name": "ENGIE",
-  "title": "Data Analyst 1",
-  "url": "https://jobs.engie.com/job/IOWA-CITY-Data-Analyst-I-IA-52240/1381144755/?ats=successfactors&utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Iowa City, IA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1798280213,
-  "date_updated": 1798440355,
-  "category": "data",
-  "terms": [],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "1b762872-ce53-47b9-a032-b549472eabfa"
-  },
-  "understudy_url": ""
- },
- {
   "id": "external--aceaa8b9-395e-4d06-bee0-c9b07cb59f93",
   "company_name": "TSMC",
   "title": "AI Hardware Research Engineer",
@@ -3168,7 +3417,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279947,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3194,7 +3443,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798279945,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3220,7 +3469,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798240948,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -3246,7 +3495,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229466,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3274,7 +3523,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229466,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3300,7 +3549,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229359,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3326,7 +3575,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229338,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3353,7 +3602,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798229006,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -3379,7 +3628,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228939,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -3403,7 +3652,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228882,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3429,7 +3678,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228876,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3455,7 +3704,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228874,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3481,7 +3730,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228870,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3508,7 +3757,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228869,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3536,7 +3785,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228869,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3564,7 +3813,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228853,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -3590,7 +3839,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228846,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3616,7 +3865,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228409,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3642,7 +3891,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228338,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3658,6 +3907,32 @@
   "understudy_url": ""
  },
  {
+  "id": "external--835356ef-4129-410b-98ac-4b26d113a525",
+  "company_name": "Oceaneering",
+  "title": "Navigation Analyst 1",
+  "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12123?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Suitland-Silver Hill, MD"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798228334,
+  "date_updated": 1798484888,
+  "category": "data",
+  "terms": [],
+  "degrees": [
+   "Associate's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "835356ef-4129-410b-98ac-4b26d113a525"
+  },
+  "understudy_url": ""
+ },
+ {
   "id": "external--6dfe2966-2f53-4655-997f-7261f5a16948",
   "company_name": "Spatial Front",
   "title": "Associate Software Developer",
@@ -3668,7 +3943,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228188,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -3692,7 +3967,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228078,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3718,7 +3993,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228078,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3744,7 +4019,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228075,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3770,7 +4045,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798228074,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3796,7 +4071,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227861,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -3822,7 +4097,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227860,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -3848,7 +4123,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227742,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -3877,7 +4152,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227556,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -3904,7 +4179,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227556,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -3928,7 +4203,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227340,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -3956,7 +4231,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798227254,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "quant",
   "terms": [],
   "degrees": [
@@ -3983,7 +4258,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798226670,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4010,7 +4285,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798226027,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4036,7 +4311,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798225897,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4062,7 +4337,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798225596,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -4088,7 +4363,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798225580,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -4114,7 +4389,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798225578,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -4140,7 +4415,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798225549,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -4171,7 +4446,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798220152,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -4195,7 +4470,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213879,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -4222,7 +4497,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213845,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4251,7 +4526,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213839,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4282,7 +4557,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213811,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4308,7 +4583,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213805,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -4332,7 +4607,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213385,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4359,7 +4634,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213379,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4385,7 +4660,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213377,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4411,7 +4686,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213372,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -4437,7 +4712,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213371,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -4463,7 +4738,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213368,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -4489,7 +4764,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213367,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4515,7 +4790,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213364,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -4541,7 +4816,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213363,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -4568,7 +4843,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213363,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -4594,7 +4869,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213362,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -4620,7 +4895,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213362,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -4648,7 +4923,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213361,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -4672,7 +4947,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213360,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4699,7 +4974,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213355,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4729,7 +5004,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213354,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -4753,7 +5028,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213348,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -4778,7 +5053,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213341,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -4802,7 +5077,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213339,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -4826,7 +5101,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213338,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4853,7 +5128,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213336,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -4882,7 +5157,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213332,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4908,7 +5183,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213315,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -4932,7 +5207,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213304,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -4958,7 +5233,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213304,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -4984,7 +5259,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213294,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -5011,7 +5286,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213277,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -5038,7 +5313,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213243,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -5064,7 +5339,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213226,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -5088,7 +5363,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213188,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -5114,7 +5389,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798213142,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5140,7 +5415,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798212945,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -5166,7 +5441,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211478,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -5192,7 +5467,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798211207,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5218,7 +5493,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798197569,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5244,7 +5519,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798197415,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "quant",
   "terms": [],
   "degrees": [
@@ -5271,7 +5546,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798197411,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5297,7 +5572,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798196503,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -5321,7 +5596,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798193267,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5347,7 +5622,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798168205,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -5373,7 +5648,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798167378,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -5399,7 +5674,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798164818,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -5425,7 +5700,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798160518,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -5449,7 +5724,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798157080,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -5475,7 +5750,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798156995,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5501,7 +5776,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798155822,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -5527,7 +5802,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798154603,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5553,7 +5828,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798154278,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -5579,7 +5854,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798150589,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -5603,7 +5878,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798140768,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -5630,7 +5905,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798140609,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -5654,7 +5929,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798140599,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -5678,7 +5953,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798140595,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5704,7 +5979,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798140578,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -5730,7 +6005,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798135886,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -5754,7 +6029,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798125284,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5780,7 +6055,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798121151,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -5804,7 +6079,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798113600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -5828,7 +6103,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798113600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -5852,7 +6127,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798106801,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5878,7 +6153,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798079898,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5904,7 +6179,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798079121,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -5930,7 +6205,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798073470,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -5944,32 +6219,6 @@
   "understudy_url": "https://understudy.live/apply/42331953?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-elevancehealth|ant-jr213326",
-  "company_name": "Elevance Health",
-  "title": "Engineer 1",
-  "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-NORFOLK-5800-NORTHAMPTON-BLVD/Engineer-I--US-_JR213326?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Norfolk, VA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1798070400,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "elevancehealth|ANT",
-   "job_id": "JR213326"
-  },
-  "understudy_url": "https://understudy.live/apply/42442055?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-hpe|acjobsite-1220543-2",
   "company_name": "Hewlett Packard Enterprise",
   "title": "Software Engineer 1",
@@ -5980,7 +6229,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6007,7 +6256,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6023,6 +6272,32 @@
   "understudy_url": "https://understudy.live/apply/42560426?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-elevancehealth|ant-jr213326",
+  "company_name": "Elevance Health",
+  "title": "Engineer 1",
+  "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-NORFOLK-5800-NORTHAMPTON-BLVD/Engineer-I--US-_JR213326?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Norfolk, VA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798070400,
+  "date_updated": 1798484888,
+  "category": "swe",
+  "terms": [],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "elevancehealth|ANT",
+   "job_id": "JR213326"
+  },
+  "understudy_url": "https://understudy.live/apply/42442055?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "external--2810c644-a759-4d73-83c3-e04f2baf4ea1",
   "company_name": "Deluxe Media",
   "title": "Junior Data Scientist",
@@ -6035,7 +6310,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070400,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -6061,7 +6336,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798070055,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -6087,7 +6362,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798068916,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -6103,30 +6378,6 @@
   "understudy_url": "https://understudy.live/apply/42287228?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "external--beab905f-2ef4-480a-a1f0-38fa811746f4",
-  "company_name": "Soleo Health",
-  "title": "Junior Software Engineer",
-  "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Chesterfield, MO"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1798068916,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "beab905f-2ef4-480a-a1f0-38fa811746f4"
-  },
-  "understudy_url": ""
- },
- {
   "id": "external--604aae3d-c04b-4be2-8e91-4e71d24cf60b",
   "company_name": "FiberLight",
   "title": "GIS Technician",
@@ -6137,7 +6388,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798067499,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -6164,7 +6415,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798066554,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -6188,7 +6439,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798065422,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -6212,7 +6463,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798059836,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -6236,7 +6487,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798059763,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -6260,7 +6511,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798057999,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -6284,7 +6535,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798056266,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6310,7 +6561,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798052966,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6339,7 +6590,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798051363,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -6367,7 +6618,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798051363,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -6394,7 +6645,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798047235,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -6418,7 +6669,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798047014,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -6446,7 +6697,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798043246,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6472,7 +6723,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798040597,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -6498,7 +6749,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798040528,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -6524,7 +6775,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798039338,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -6548,7 +6799,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798039105,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6574,7 +6825,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798038080,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -6600,7 +6851,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798033621,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -6624,7 +6875,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798029054,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6650,7 +6901,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798027426,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -6664,30 +6915,6 @@
   "understudy_url": "https://understudy.live/apply/42357618?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26016119",
-  "company_name": "Emerson Electric",
-  "title": "Analog & Embedded Hardware Design Engineer",
-  "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Shakopee, MN, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1798027200,
-  "date_updated": 1798440355,
-  "category": "hardware",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Does Not Offer Sponsorship",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "hdjq.fa.us2.oraclecloud.com|CX_1",
-   "job_id": "26016119"
-  },
-  "understudy_url": "https://understudy.live/apply/42221091?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26016104",
   "company_name": "Emerson Electric",
   "title": "Embedded Software Test Engineer",
@@ -6698,7 +6925,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798027200,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -6712,6 +6939,30 @@
   "understudy_url": "https://understudy.live/apply/42090502?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26016119",
+  "company_name": "Emerson Electric",
+  "title": "Analog & Embedded Hardware Design Engineer",
+  "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Shakopee, MN, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1798027200,
+  "date_updated": 1798484888,
+  "category": "hardware",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "Does Not Offer Sponsorship",
+  "on_simplify": false,
+  "source": {
+   "ats": "oracle",
+   "board": "hdjq.fa.us2.oraclecloud.com|CX_1",
+   "job_id": "26016119"
+  },
+  "understudy_url": "https://understudy.live/apply/42221091?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "smartrecruiters-miratech1-744000168718519",
   "company_name": "Miratech",
   "title": "Junior AI Automation Engineer",
@@ -6722,7 +6973,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798022907,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -6747,7 +6998,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798022144,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -6773,7 +7024,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1798012800,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -6789,32 +7040,6 @@
   "understudy_url": ""
  },
  {
-  "id": "workday-genpt|careers-0000041860",
-  "company_name": "Genuine Parts Company",
-  "title": "Software Engineer 1",
-  "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Birmingham, AL"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797984000,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "genpt|Careers",
-   "job_id": "0000041860"
-  },
-  "understudy_url": "https://understudy.live/apply/42400257?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-argonne|argonne_careers-423909-1",
   "company_name": "Argonne National Laboratory",
   "title": "Assistant Software Engineer, Data Systems",
@@ -6825,7 +7050,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6842,21 +7067,17 @@
   "understudy_url": "https://understudy.live/apply/42536715?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-frostbank|external-r262568",
-  "company_name": "Frostbank",
-  "title": "Software Engineer 1 - Financial Crimes",
-  "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568?utm_source=understudy&ref=understudy-list",
+  "id": "workday-genpt|careers-0000041860",
+  "company_name": "Genuine Parts Company",
+  "title": "Software Engineer 1",
+  "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860?utm_source=understudy&ref=understudy-list",
   "locations": [
-   "Houston, TX",
-   "Austin, TX",
-   "Dallas, TX",
-   "San Antonio, TX",
-   "Fort Worth, TX"
+   "Birmingham, AL"
   ],
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6866,10 +7087,34 @@
   "on_simplify": true,
   "source": {
    "ats": "workday",
-   "board": "frostbank|external",
-   "job_id": "R262568"
+   "board": "genpt|Careers",
+   "job_id": "0000041860"
   },
-  "understudy_url": "https://understudy.live/apply/42582378?utm_source=ghlist&utm_medium=row"
+  "understudy_url": "https://understudy.live/apply/42400257?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workable-sigmadefense-daea691e19",
+  "company_name": "Sigma Defense",
+  "title": "1454 - RF Electrical Engineer",
+  "url": "https://apply.workable.com/j/DAEA691E19?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Huntsville, Alabama, United States"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984000,
+  "date_updated": 1798484888,
+  "category": "hardware",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "U.S. Citizenship is Required",
+  "on_simplify": false,
+  "source": {
+   "ats": "workable",
+   "board": "sigmadefense",
+   "job_id": "DAEA691E19"
+  },
+  "understudy_url": "https://understudy.live/apply/42718257?utm_source=ghlist&utm_medium=row"
  },
  {
   "id": "workday-analogdevices|external-r266634",
@@ -6882,7 +7127,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -6908,7 +7153,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6935,7 +7180,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -6961,7 +7206,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -6975,6 +7220,34 @@
   "understudy_url": "https://understudy.live/apply/42299554?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-gaig|gaig_external-r10019-1",
+  "company_name": "Great American Insurance Company",
+  "title": "Associate Data Scientist - Graduate Development Program",
+  "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Richfield, OH"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797984000,
+  "date_updated": 1798484888,
+  "category": "data",
+  "terms": [],
+  "degrees": [
+   "Bachelor's",
+   "Master's",
+   "PhD"
+  ],
+  "sponsorship": "Does Not Offer Sponsorship",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "gaig|GAIG_External",
+   "job_id": "R10019-1"
+  },
+  "understudy_url": "https://understudy.live/apply/42171226?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-walmart|walmartexternal-r-2734440-2",
   "company_name": "Walmart",
   "title": "Software Engineer 2",
@@ -6985,7 +7258,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -7011,7 +7284,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7029,34 +7302,6 @@
   "understudy_url": "https://understudy.live/apply/42225577?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-gaig|gaig_external-r10019-1",
-  "company_name": "Great American Insurance Company",
-  "title": "Associate Data Scientist - Graduate Development Program",
-  "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Richfield, OH"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797984000,
-  "date_updated": 1798440355,
-  "category": "data",
-  "terms": [],
-  "degrees": [
-   "Bachelor's",
-   "Master's",
-   "PhD"
-  ],
-  "sponsorship": "Does Not Offer Sponsorship",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "gaig|GAIG_External",
-   "job_id": "R10019-1"
-  },
-  "understudy_url": "https://understudy.live/apply/42171226?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "external--b2d16db5-2dd9-4d5d-a8fb-b486277fd6ff",
   "company_name": "Sophos",
   "title": "Graduate Software Developer - IT Services",
@@ -7067,7 +7312,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -7093,7 +7338,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7124,7 +7369,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7150,7 +7395,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7176,7 +7421,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7202,7 +7447,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -7229,7 +7474,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797984000,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7256,7 +7501,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797983988,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -7280,7 +7525,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797983788,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -7306,7 +7551,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797983079,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7333,7 +7578,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797982098,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7360,7 +7605,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797980985,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -7384,7 +7629,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797980675,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7410,7 +7655,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797973377,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -7434,7 +7679,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797973361,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -7458,7 +7703,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797972843,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -7482,7 +7727,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797969731,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -7506,7 +7751,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797969360,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -7531,7 +7776,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797969014,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -7545,32 +7790,6 @@
   "understudy_url": "https://understudy.live/apply/41738754?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "rippling-potomac-e943be00-d3f7-4c71-b9a1-4ddecc9d0e95",
-  "company_name": "Potomac",
-  "title": "Investment Analyst, Quantitative Research",
-  "url": "https://ats.rippling.com/potomac/jobs/e943be00-d3f7-4c71-b9a1-4ddecc9d0e95?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Bethesda, MD"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797968793,
-  "date_updated": 1798440355,
-  "category": "quant",
-  "terms": [],
-  "degrees": [
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "rippling",
-   "board": "potomac",
-   "job_id": "e943be00-d3f7-4c71-b9a1-4ddecc9d0e95"
-  },
-  "understudy_url": "https://understudy.live/apply/41992999?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "external--ccc52ef8-ea4c-4073-a469-c0b0705e9545",
   "company_name": "L3Harris Technologies",
   "title": "Associate Integration and Test Engineer",
@@ -7581,7 +7800,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797967904,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -7607,7 +7826,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797967519,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -7634,7 +7853,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797967253,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7662,7 +7881,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797966749,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7688,7 +7907,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797966689,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -7715,7 +7934,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797966362,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -7742,7 +7961,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797961756,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -7766,7 +7985,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797959246,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -7790,7 +8009,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797958358,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -7814,7 +8033,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797957037,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -7840,7 +8059,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797955297,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -7864,7 +8083,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797954743,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -7888,7 +8107,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797953910,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -7914,7 +8133,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797950722,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -7938,7 +8157,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797946729,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -7962,7 +8181,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797941476,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -7976,30 +8195,6 @@
   "understudy_url": "https://understudy.live/apply/41559675?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "amazon-amazon-10635439",
-  "company_name": "Amazon",
-  "title": "Electrical Engineer, Amazon Leo Optical Inter-Satellite Link",
-  "url": "https://www.amazon.jobs/en/jobs/10635439/electrical-engineer-amazon-leo-optical-inter-satellite-link?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Redmond, Washington, USA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797940800,
-  "date_updated": 1798440355,
-  "category": "hardware",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "U.S. Citizenship is Required",
-  "on_simplify": false,
-  "source": {
-   "ats": "amazon",
-   "board": "amazon",
-   "job_id": "10635439"
-  },
-  "understudy_url": "https://understudy.live/apply/41745874?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26014561",
   "company_name": "Emerson Electric",
   "title": "Software Test Engineer (LabVIEW/TestStand)",
@@ -8010,7 +8205,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797940800,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8034,7 +8229,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797940800,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [],
@@ -8058,7 +8253,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797940800,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8082,7 +8277,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797940800,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8096,6 +8291,30 @@
   "understudy_url": "https://understudy.live/apply/41641309?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "amazon-amazon-10635439",
+  "company_name": "Amazon",
+  "title": "Electrical Engineer, Amazon Leo Optical Inter-Satellite Link",
+  "url": "https://www.amazon.jobs/en/jobs/10635439/electrical-engineer-amazon-leo-optical-inter-satellite-link?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Redmond, Washington, USA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797940800,
+  "date_updated": 1798484888,
+  "category": "hardware",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "U.S. Citizenship is Required",
+  "on_simplify": false,
+  "source": {
+   "ats": "amazon",
+   "board": "amazon",
+   "job_id": "10635439"
+  },
+  "understudy_url": "https://understudy.live/apply/41745874?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "lever-companial-81cddd50-ac7a-4e04-915b-cec515815b06",
   "company_name": "Companial",
   "title": "Partner Technology Strategist – AI & Azure  (junior)",
@@ -8106,7 +8325,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797939201,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -8130,7 +8349,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797937655,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "quant",
   "terms": [],
   "degrees": [
@@ -8157,7 +8376,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797935703,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -8185,7 +8404,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797915600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -8213,7 +8432,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797907531,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8237,7 +8456,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905655,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -8265,7 +8484,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905652,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -8293,7 +8512,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797905619,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -8309,30 +8528,6 @@
   "understudy_url": ""
  },
  {
-  "id": "workday-repligen|repligen_careers-r-971",
-  "company_name": "Repligen",
-  "title": "AI Engineer I",
-  "url": "https://repligen.wd108.myworkdayjobs.com/Repligen_Careers/job/Waltham-MA/AI-Engineer-I_R-971?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Waltham, MA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797905053,
-  "date_updated": 1798440355,
-  "category": "data",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "workday",
-   "board": "repligen|Repligen_Careers",
-   "job_id": "R-971"
-  },
-  "understudy_url": "https://understudy.live/apply/41387469?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "external--06868183-d444-4893-aab2-c047800e2558",
   "company_name": "Evri",
   "title": "Operations Intelligence Data Analyst New Grad - Operations Intelligence",
@@ -8343,7 +8538,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797901200,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -8369,7 +8564,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897801,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -8395,7 +8590,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -8420,7 +8615,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -8447,7 +8642,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -8474,7 +8669,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -8500,7 +8695,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8524,7 +8719,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -8541,59 +8736,6 @@
   "understudy_url": "https://understudy.live/apply/41663934?utm_source=ghlist&utm_medium=row"
  },
  {
-  "id": "workday-pae|amentum_careers-r0179112",
-  "company_name": "PAE",
-  "title": "Junior C or C++ Developer",
-  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Dahlgren, VA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797897600,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "pae|amentum_careers",
-   "job_id": "R0179112"
-  },
-  "understudy_url": "https://understudy.live/apply/41753832?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-dow|externalcareers-r2069479",
-  "company_name": "Dow Chemical Company",
-  "title": "Associate Software Engineer",
-  "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Houston, TX",
-   "Midland, MI"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797897600,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "workday",
-   "board": "dow|ExternalCareers",
-   "job_id": "R2069479"
-  },
-  "understudy_url": "https://understudy.live/apply/42047849?utm_source=ghlist&utm_medium=row"
- },
- {
   "id": "workday-psu|psu_staff-0000085248-1",
   "company_name": "Pennsylvania State University",
   "title": "Chemical Engineering Research Assistant",
@@ -8604,7 +8746,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8632,7 +8774,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -8648,6 +8790,59 @@
   "understudy_url": "https://understudy.live/apply/41753841?utm_source=ghlist&utm_medium=row"
  },
  {
+  "id": "workday-pae|amentum_careers-r0179112",
+  "company_name": "PAE",
+  "title": "Junior C or C++ Developer",
+  "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-VA-Dahlgren/Junior-C-or-C---Developer_R0179112?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Dahlgren, VA"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798484888,
+  "category": "swe",
+  "terms": [],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "pae|amentum_careers",
+   "job_id": "R0179112"
+  },
+  "understudy_url": "https://understudy.live/apply/41753832?utm_source=ghlist&utm_medium=row"
+ },
+ {
+  "id": "workday-dow|externalcareers-r2069479",
+  "company_name": "Dow Chemical Company",
+  "title": "Associate Software Engineer",
+  "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Houston, TX",
+   "Midland, MI"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797897600,
+  "date_updated": 1798484888,
+  "category": "swe",
+  "terms": [],
+  "degrees": [
+   "Bachelor's"
+  ],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "workday",
+   "board": "dow|ExternalCareers",
+   "job_id": "R2069479"
+  },
+  "understudy_url": "https://understudy.live/apply/42047849?utm_source=ghlist&utm_medium=row"
+ },
+ {
   "id": "workday-isu|iowastatejobs-r20451",
   "company_name": "Iowa State University",
   "title": "Software Developer 1",
@@ -8658,7 +8853,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8682,7 +8877,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8706,7 +8901,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -8733,7 +8928,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897600,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [
@@ -8759,7 +8954,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797897446,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -8785,7 +8980,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895233,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -8811,7 +9006,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895233,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -8837,7 +9032,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797895145,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "hardware",
   "terms": [],
   "degrees": [
@@ -8863,7 +9058,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797894648,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [],
@@ -8887,7 +9082,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797893875,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8911,7 +9106,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797890010,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8935,7 +9130,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797889795,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -8959,7 +9154,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797889592,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -8985,7 +9180,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797889577,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -9009,7 +9204,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797885010,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -9033,7 +9228,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797883689,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "pm",
   "terms": [],
   "degrees": [],
@@ -9059,7 +9254,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797883642,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -9075,6 +9270,30 @@
   "understudy_url": ""
  },
  {
+  "id": "external--846c3077-db86-4e6d-abc1-dc6e8ec57781",
+  "company_name": "SAIC",
+  "title": "Engineering Technician",
+  "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620202?utm_source=understudy&ref=understudy-list",
+  "locations": [
+   "Middletown, RI"
+  ],
+  "active": true,
+  "is_visible": true,
+  "date_posted": 1797883058,
+  "date_updated": 1798484888,
+  "category": "hardware",
+  "terms": [],
+  "degrees": [],
+  "sponsorship": "Other",
+  "on_simplify": true,
+  "source": {
+   "ats": "external",
+   "board": "",
+   "job_id": "846c3077-db86-4e6d-abc1-dc6e8ec57781"
+  },
+  "understudy_url": ""
+ },
+ {
   "id": "greenhouse-voyagertechnologiesinc-4547080009",
   "company_name": "Voyager Technologies, Inc.",
   "title": "Aerospace Systems Engineer I",
@@ -9085,7 +9304,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797882981,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -9109,7 +9328,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797882889,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -9136,7 +9355,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797881549,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [],
@@ -9160,7 +9379,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797881376,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -9186,7 +9405,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797881376,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "swe",
   "terms": [],
   "degrees": [
@@ -9212,7 +9431,7 @@
   "active": true,
   "is_visible": true,
   "date_posted": 1797880625,
-  "date_updated": 1798440355,
+  "date_updated": 1798484888,
   "category": "data",
   "terms": [],
   "degrees": [
@@ -9224,406 +9443,6 @@
    "ats": "external",
    "board": "",
    "job_id": "a1c24723-2ba8-44cf-99e7-69e7c0cc8523"
-  },
-  "understudy_url": ""
- },
- {
-  "id": "ashby-meow-9e4b85dc-904e-4051-a2e0-83c1ede1fd8f",
-  "company_name": "Meow",
-  "title": "Software Engineer - December 2026 Graduates",
-  "url": "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "New York City"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797879026,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "U.S. Citizenship is Required",
-  "on_simplify": true,
-  "source": {
-   "ats": "ashby",
-   "board": "meow",
-   "job_id": "9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
-  },
-  "understudy_url": "https://understudy.live/apply/41196333?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "eightfold-lockheedmartin-996478603145",
-  "company_name": "Lockheed Martin",
-  "title": "Software Quality Engineer Stf - E4",
-  "url": "https://lockheedmartin.eightfold.ai/careers/job/996478603145?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Fort Worth, TX, US"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797877333,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "eightfold",
-   "board": "lockheedmartin",
-   "job_id": "996478603145"
-  },
-  "understudy_url": "https://understudy.live/apply/41218576?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "greenhouse-voyagertechnologiesinc-4555390009",
-  "company_name": "Voyager Technologies, Inc.",
-  "title": "Electrical Integration and Test Engineer I",
-  "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4555390009?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Pittsburgh, PA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797874621,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "U.S. Citizenship is Required",
-  "on_simplify": false,
-  "source": {
-   "ats": "greenhouse",
-   "board": "voyagertechnologiesinc",
-   "job_id": "4555390009"
-  },
-  "understudy_url": "https://understudy.live/apply/41175951?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "eightfold-lockheedmartin-996477304747",
-  "company_name": "Lockheed Martin",
-  "title": "A/AI Machine Learning Engineering - Early Career",
-  "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304747?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Littleton, CO, US",
-   "Sunnyvale, CA, US",
-   "King of Prussia, PA, US"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797867700,
-  "date_updated": 1798440355,
-  "category": "data",
-  "terms": [],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "U.S. Citizenship is Required",
-  "on_simplify": true,
-  "source": {
-   "ats": "eightfold",
-   "board": "lockheedmartin",
-   "job_id": "996477304747"
-  },
-  "understudy_url": "https://understudy.live/apply/41144061?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "eightfold-lockheedmartin-996478477876",
-  "company_name": "Lockheed Martin",
-  "title": "Classified Cyber Security - E2",
-  "url": "https://lockheedmartin.eightfold.ai/careers/job/996478477876?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Liverpool, NY, US"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797867626,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "eightfold",
-   "board": "lockheedmartin",
-   "job_id": "996478477876"
-  },
-  "understudy_url": "https://understudy.live/apply/41144060?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "external--6be8579a-0d61-41e4-beeb-9bdb25081a09",
-  "company_name": "Trane Technologies",
-  "title": "Accelerated Development Program - AI & Analytics",
-  "url": "https://careers.tranetechnologies.com/global/en/job/JR-7594?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Davidson, NC"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797867325,
-  "date_updated": 1798440355,
-  "category": "data",
-  "terms": [],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "6be8579a-0d61-41e4-beeb-9bdb25081a09"
-  },
-  "understudy_url": ""
- },
- {
-  "id": "amazon-amazon-10634704",
-  "company_name": "Amazon",
-  "title": "Security Engineer I, CLS Application Security",
-  "url": "https://www.amazon.jobs/en/jobs/10634704/security-engineer-i-cls-application-security?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Irvine, California, USA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797854400,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "amazon",
-   "board": "amazon",
-   "job_id": "10634704"
-  },
-  "understudy_url": "https://understudy.live/apply/41271656?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "oracle-eexs.fa.us2.oraclecloud.com|greenwoodvillagesouth-42985",
-  "company_name": "Greenwood Village South",
-  "title": "Data Engineering Associate",
-  "url": "https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Des Moines, IA, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797854400,
-  "date_updated": 1798440355,
-  "category": "data",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "eexs.fa.us2.oraclecloud.com|GreenwoodVillageSouth",
-   "job_id": "42985"
-  },
-  "understudy_url": "https://understudy.live/apply/41152884?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "oracle-eihu.fa.us8.oraclecloud.com|cx-2620148",
-  "company_name": "SAIC",
-  "title": "Junior Software Engineer",
-  "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620148?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Reston, VA, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797854400,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "U.S. Citizenship is Required",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "eihu.fa.us8.oraclecloud.com|CX",
-   "job_id": "2620148"
-  },
-  "understudy_url": "https://understudy.live/apply/41197972?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26014033",
-  "company_name": "Emerson Electric",
-  "title": "Controls Engineer - Renewable Solutions",
-  "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014033?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Pittsburgh, PA, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797854400,
-  "date_updated": 1798440355,
-  "category": "hardware",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Does Not Offer Sponsorship",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "hdjq.fa.us2.oraclecloud.com|CX_1",
-   "job_id": "26014033"
-  },
-  "understudy_url": "https://understudy.live/apply/41254624?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26015252",
-  "company_name": "Emerson Electric",
-  "title": "Controls & Automation Engineer - Power Retrofit",
-  "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015252?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Pittsburgh, PA, United States"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797854400,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Does Not Offer Sponsorship",
-  "on_simplify": false,
-  "source": {
-   "ats": "oracle",
-   "board": "hdjq.fa.us2.oraclecloud.com|CX_1",
-   "job_id": "26015252"
-  },
-  "understudy_url": "https://understudy.live/apply/41218386?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "lever-ion-619d22de-14cc-486e-89eb-929f783621a6",
-  "company_name": "ION Group",
-  "title": "Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale",
-  "url": "https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Uniondale, New York"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797852568,
-  "date_updated": 1798440355,
-  "category": "quant",
-  "terms": [],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "lever",
-   "board": "ion",
-   "job_id": "619d22de-14cc-486e-89eb-929f783621a6"
-  },
-  "understudy_url": "https://understudy.live/apply/41109200?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "lever-ion-50fd812c-dded-459b-925a-d10c7eeb0a98",
-  "company_name": "ION Group",
-  "title": "Software Developer, 2027 Leadership Development Program, Uniondale",
-  "url": "https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Uniondale, New York"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797851328,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [
-   "Bachelor's",
-   "Master's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "lever",
-   "board": "ion",
-   "job_id": "50fd812c-dded-459b-925a-d10c7eeb0a98"
-  },
-  "understudy_url": "https://understudy.live/apply/41109202?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "workday-repsol|repsol-84883-3",
-  "company_name": "Repsol",
-  "title": "Crude Oil Junior Trader",
-  "url": "https://repsol.wd3.myworkdayjobs.com/Repsol/job/Houston/Crude-Oil-Junior-Trader_84883-3?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Houston"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797851096,
-  "date_updated": 1798440355,
-  "category": "quant",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": false,
-  "source": {
-   "ats": "workday",
-   "board": "repsol|Repsol",
-   "job_id": "84883-3"
-  },
-  "understudy_url": "https://understudy.live/apply/41995193?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "lever-ion-47f3dd5c-a704-4682-a65e-db6454d02836",
-  "company_name": "ION Group",
-  "title": "Product Management Analyst, 2027 Leadership Development Program, Uniondale",
-  "url": "https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Uniondale, New York"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797850286,
-  "date_updated": 1798440355,
-  "category": "pm",
-  "terms": [],
-  "degrees": [
-   "Bachelor's"
-  ],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "lever",
-   "board": "ion",
-   "job_id": "47f3dd5c-a704-4682-a65e-db6454d02836"
-  },
-  "understudy_url": "https://understudy.live/apply/41108858?utm_source=ghlist&utm_medium=row"
- },
- {
-  "id": "external--543b0d2b-5053-41c6-b370-5165047f095c",
-  "company_name": "Weekday AI",
-  "title": "Associate Forward Deployed Engineer",
-  "url": "https://apply.workable.com/weekday-1/j/F7299B70B0/apply?utm_source=understudy&ref=understudy-list",
-  "locations": [
-   "Remote in USA"
-  ],
-  "active": true,
-  "is_visible": true,
-  "date_posted": 1797841913,
-  "date_updated": 1798440355,
-  "category": "swe",
-  "terms": [],
-  "degrees": [],
-  "sponsorship": "Other",
-  "on_simplify": true,
-  "source": {
-   "ats": "external",
-   "board": "",
-   "job_id": "543b0d2b-5053-41c6-b370-5165047f095c"
   },
   "understudy_url": ""
  }
